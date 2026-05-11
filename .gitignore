@@ -1,0 +1,16 @@
+# Local Postgres data
+pgdata/
+
+# Backups and dumps (may contain PHI or secrets)
+backups/*
+!backups/.gitkeep
+dumps/
+*.dump
+*.sql.dump
+
+# Python
+__pycache__/
+*.py[cod]
+
+.DS_Store
+*.log
